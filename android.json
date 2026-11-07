@@ -1,7 +1,7 @@
 {
-  "version": "0.4.1",
-  "version_code": 401,
-  "notes": "- **Everyone connects the same way.** The app now always uses the public\n  server address for everyone except the server owner, even if an older\n  version had saved a different one, so nobody has to pick a server.\n\n---\nInstalled apps update themselves: open Unseen Media and accept the update prompt, or use Settings \u2192 Updates \u2192 Check now.\n\n\ud83e\udd16 Generated with [Claude Code](https://claude.com/claude-code)",
-  "url": "https://github.com/Unseen-Media/unseen-android-releases/releases/download/android-v0.4.1/UnseenMedia-android.apk",
-  "sha256": "cbea8a6162d4ac31c87a93b6eaa7d43f2013afd516f5691126b8c11bc795e3b0"
+  "version": "0.4.2",
+  "version_code": 402,
+  "notes": "- **Encrypted connection.** The app now talks to the server over HTTPS, so your login and everything you watch travel encrypted. Nothing to change on your side.\n\n---\nInstalled apps update themselves: open Unseen Media and accept the update prompt, or use Settings \u2192 Updates \u2192 Check now.\n\n\ud83e\udd16 Generated with [Claude Code](https://claude.com/claude-code)",
+  "url": "https://github.com/Unseen-Media/unseen-android-releases/releases/download/android-v0.4.2/UnseenMedia-android.apk",
+  "sha256": "0f573e8b06db9106014dfc58697ed51fd4d17a40e7d82176cc580d75c70518a9"
 }
